@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="KafkaPractice.Consumer/KafkaPractice.Consumer.csproj" />
+  <Project Path="KafkaPractice.Producer/KafkaPractice.Producer.csproj" />
+</Solution>
